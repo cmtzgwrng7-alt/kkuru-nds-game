@@ -12,6 +12,8 @@ jobs:
           rm -rf cards/source/*
           cp project/source/* cards/source/
           make -C cards
+          cd cards
+          ndstool -c cards.nds -9 cards.elf -b ../project/icon.bmp "아따맘마;같은 카드 맞추기;KKURU GAMES"
       - uses: actions/upload-artifact@v4
         with:
           name: cards-nds
